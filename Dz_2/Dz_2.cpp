@@ -244,7 +244,7 @@ int main() {
             cout << "Goodbye!" << endl;
             break;
         default:
-            cout << "Invalid choice. Please try again." << endl;
+            cout << "Nuh huh. Try again." << endl;
         }
 
         if (choice != 0) {
